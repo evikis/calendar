@@ -1,0 +1,125 @@
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Стили для кнопок */
+.button {
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 5, 0, 0, 2);
+}
+
+.button:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 8, 0, 0, 3);
+}
+
+/* Стили для вкладок */
+.tab-pane {
+    -fx-background-color: #f5f5f5;
+}
+
+.tab {
+    -fx-background-color: #e0e0e0;
+    -fx-background-radius: 5 5 0 0;
+    -fx-padding: 8 15;
+}
+
+.tab:selected {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #ddd;
+    -fx-border-width: 1 1 0 1;
+}
+
+.tab-label {
+    -fx-font-weight: bold;
+}
+
+/* Стили для таблиц и списков */
+.list-view, .table-view {
+    -fx-background-color: white;
+    -fx-border-color: #ddd;
+    -fx-border-radius: 5;
+}
+
+.list-cell {
+    -fx-padding: 8 12;
+}
+
+.list-cell:even {
+    -fx-background-color: #f9f9f9;
+}
+
+.list-cell:selected {
+    -fx-background-color: #2196F3;
+    -fx-text-fill: white;
+}
+
+/* Стили для диалогов */
+.dialog-pane {
+    -fx-background-color: white;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: #f5f5f5;
+}
+
+/* Стили для полей ввода */
+.text-field, .password-field, .text-area {
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-border-color: #ddd;
+    -fx-padding: 8;
+}
+
+.text-field:focused, .password-field:focused, .text-area:focused {
+    -fx-border-color: #2196F3;
+}
+
+/* Стили для меню */
+.menu-bar {
+    -fx-background-color: #f8f9fa;
+    -fx-border-color: #dee2e6;
+    -fx-border-width: 0 0 1 0;
+}
+
+.menu-bar .menu {
+    -fx-padding: 8 12;
+}
+
+.menu-bar .menu:hover {
+    -fx-background-color: #e9ecef;
+}
+
+/* Стили для датапикеров */
+.date-picker {
+    -fx-background-radius: 5;
+}
+
+.date-picker .text-field {
+    -fx-background-radius: 5 0 0 5;
+}
+
+/* Стили для комбобоксов */
+.combo-box {
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+}
+
+/* Стили для чекбоксов */
+.check-box {
+    -fx-padding: 5;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #2196F3;
+}
+
+/* Анимации */
+.button {
+    -fx-transition: all 0.3s;
+}
+
+.list-cell {
+    -fx-transition: all 0.2s;
+}
